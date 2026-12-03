@@ -1,0 +1,56 @@
+Selected lines from original academic command outputs; not a complete transcript.
+
+--- mdadm_detail.txt ---
+/dev/md127:
+Raid Level : raid1
+Array Size : 5237760 (5.00 GiB 5.36 GB)
+Raid Devices : 2
+Total Devices : 2
+State : clean
+Active Devices : 2
+Working Devices : 2
+Failed Devices : 0
+Spare Devices : 0
+
+--- tp4-q1.txt ---
+/dev/md0:
+Raid Level : raid5
+Array Size : 10473472 (9.99 GiB 10.72 GB)
+Raid Devices : 3
+Total Devices : 4
+State : clean
+Active Devices : 3
+Working Devices : 4
+Failed Devices : 0
+Spare Devices : 1
+Layout : left-symmetric
+Chunk Size : 512K
+
+/dev/md1:
+Raid Level : raid5
+Array Size : 10473472 (9.99 GiB 10.72 GB)
+Raid Devices : 3
+Total Devices : 4
+State : clean
+Active Devices : 3
+Working Devices : 4
+Failed Devices : 0
+Spare Devices : 1
+Layout : left-symmetric
+Chunk Size : 512K
+
+--- tp4-q2.txt ---
+LV Path                /dev/vg-iscsi/lun0-windows
+LV Name                lun0-windows
+VG Name                vg-iscsi
+LV Write Access        read/write
+LV Status              available
+LV Size                10.00 GiB
+Segments               2
+LV Path                /dev/vg-iscsi/lun0-linux
+LV Name                lun0-linux
+VG Name                vg-iscsi
+LV Write Access        read/write
+LV Status              available
+LV Size                10.00 GiB
+Segments               2

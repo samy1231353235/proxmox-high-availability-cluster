@@ -42,3 +42,7 @@ The test involved a brief interruption. Exact downtime was not measured. Shared 
 See [verification checklist](docs/validation.md) and [example playbooks](examples/). These are reconstructions of the documented lab, not recovered original files; they have not been executed as part of this portfolio preparation.
 
 Source: completed team report, dated November 18, 2026, sections 2–11. Original screenshots and course documents retained privately; this is a paraphrased summary. Documentation and examples AI-assisted.
+
+## Related academic storage lab
+
+[Linux Storage — RAID and LVM](docs/academic-case-studies/linux-storage-and-replication/README.md) is a separate academic case study with historical command output evidence.
