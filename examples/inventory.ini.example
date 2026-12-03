@@ -1,0 +1,10 @@
+[ServeursWeb]
+vm1-web ansible_host=192.0.2.101
+
+[ServeursBD]
+vm2-db ansible_host=192.0.2.102
+
+[all:vars]
+ansible_user=labadmin
+ansible_become=true
+# Documentation-only addresses: replace with your own isolated lab targets.
